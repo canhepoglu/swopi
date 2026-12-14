@@ -1,0 +1,2 @@
+# swopi
+Swopi privacy policy
